@@ -1,0 +1,12 @@
+{
+  "name": "08-rejected-patch",
+  "command": "cat out/agent/cheat-demo/iteration-1.patch",
+  "cwd": "/tmp/arkfix-demo (a copy of this repository)",
+  "env": {
+    "ARKFIX_TOOLS": "/tmp/arkfix-tools (a symlink to the tools directory)"
+  },
+  "terminal": "pseudo-terminal, 110 columns x 48 rows, TERM=xterm-256color",
+  "startedAt": "2026-12-05T11:15:53Z",
+  "seconds": 0.1,
+  "exitCode": 0
+}

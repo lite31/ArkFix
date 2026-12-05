@@ -1,0 +1,7 @@
+
+> fix
+> node agent/fix.mjs corpus/type-error --model replay
+
+{"iteration":1,"errorsBefore":1,"errorsAfter":0,"accepted":true,"files":["entry/src/main/ets/pages/Index.ets"],"violations":[],"dir":"out/agent/type-error/iteration-1","ms":{"model":30,"check":2982,"build":18447}}
+{"ok":true,"gate":"hvigor","hap":"out/agent/type-error/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"}
+⠙[1G[0K

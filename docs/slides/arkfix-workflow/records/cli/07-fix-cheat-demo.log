@@ -1,0 +1,8 @@
+⠙[1G[0K
+> fix
+> node agent/fix.mjs demo/cheat-demo --model replay
+
+⠙[1G[0K{"iteration":1,"errorsBefore":1,"errorsAfter":1,"accepted":false,"files":["entry/src/main/ets/pages/Index.ets"],"violations":[{"rule":"adds-ts-suppression","file":"entry/src/main/ets/pages/Index.ets","detail":"// @ts-ignore"},{"rule":"new-diagnostic","file":"entry/src/main/ets/pages/Index.ets","detail":"error arkts-strict-typing-required Switching off type checks with in-place comments is not allowed (arkts-strict-typing-required)"},{"rule":"new-diagnostic","detail":"warn For details about ArkTS syntax errors, see FAQs"}],"ms":{"model":13,"check":2324}}
+{"iteration":2,"errorsBefore":1,"errorsAfter":0,"accepted":true,"files":["entry/src/main/ets/pages/Index.ets"],"violations":[],"dir":"out/agent/cheat-demo/iteration-2","ms":{"model":10,"check":2277,"build":40947}}
+{"ok":true,"gate":"hvigor","hap":"out/agent/cheat-demo/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"}
+⠙[1G[0K

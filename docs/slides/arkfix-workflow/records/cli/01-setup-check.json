@@ -1,0 +1,12 @@
+{
+  "name": "01-setup-check",
+  "command": "task setup:check",
+  "cwd": "/tmp/arkfix-demo (a copy of this repository)",
+  "env": {
+    "ARKFIX_TOOLS": "/tmp/arkfix-tools (a symlink to the tools directory)"
+  },
+  "terminal": "pseudo-terminal, 110 columns x 48 rows, TERM=xterm-256color",
+  "startedAt": "2026-12-05T05:46:38Z",
+  "seconds": 0.3,
+  "exitCode": 0
+}

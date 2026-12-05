@@ -1,0 +1,12 @@
+{
+  "name": "07-fix-cheat-demo",
+  "command": "npm run fix -- demo/cheat-demo --model replay",
+  "cwd": "/tmp/arkfix-demo (a copy of this repository)",
+  "env": {
+    "ARKFIX_TOOLS": "/tmp/arkfix-tools (a symlink to the tools directory)"
+  },
+  "terminal": "pseudo-terminal, 110 columns x 48 rows, TERM=xterm-256color",
+  "startedAt": "2026-12-05T11:14:50Z",
+  "seconds": 58.3,
+  "exitCode": 0
+}

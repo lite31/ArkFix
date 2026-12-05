@@ -1,0 +1,9 @@
+{
+  "model": "openai/gpt-5-mini",
+  "replies": [
+    {
+      "promptSha256": "427f29ce6ab68d78a93d7ad9f3be60697d9ebc15d691c293e7fc780abfa062f5",
+      "reply": "```diff\n--- a/entry/src/main/ets/pages/Index.ets\n+++ b/entry/src/main/ets/pages/Index.ets\n@@ -1,20 +1,20 @@\n @Entry\n @Component\n struct Index {\n-  @State message: string = 42;\n+  @State message: string = '42';\n \n   build() {\n     Row() {\n       Column() {\n         Text(this.message)\n           .fontSize(50)\n           .fontWeight(FontWeight.Bold)\n           .onClick(() => {\n             this.message = 'Hello ArkTS';\n           })\n       }\n       .width('100%')\n     }\n     .height('100%')\n   }\n }\n```"
+    }
+  ]
+}

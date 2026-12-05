@@ -1,0 +1,71 @@
+version: "3"
+
+# Tools come from $ARKFIX_TOOLS, default ~/arkfix-tools. tools.mjs lists what goes where;
+# `task setup` downloads the missing ones.
+
+tasks:
+  default:
+    desc: List every task
+    cmds:
+      - task --list
+
+  install:
+    desc: Install the npm packages
+    cmds:
+      - npm install
+
+  setup:
+    desc: Download whichever tools are missing into $ARKFIX_TOOLS (about 5 GB, archives not kept)
+    cmds:
+      - node scripts/setup.mjs
+
+  setup:check:
+    desc: Report which tools are present in $ARKFIX_TOOLS without downloading; fails if any is missing
+    cmds:
+      - node scripts/setup.mjs --check
+
+  test:
+    desc: Run the checker tests (fixtures/ok, fixtures/bad, fixtures/new-api) and the agent guard tests
+    cmds:
+      - npm test
+
+  corpus:
+    desc: Check every corpus app fails with its expected codes and builds with fix.patch
+    cmds:
+      - npm run corpus:verify
+
+  fix:
+    desc: "Fix an app with the agent loop, e.g. task fix -- corpus/type-error --model replay"
+    cmds:
+      - node agent/fix.mjs {{.CLI_ARGS}}
+
+  web:
+    desc: Serve the browser checker on http://127.0.0.1:8787/
+    cmds:
+      - npm run web
+
+  web-bench:
+    desc: Load the browser checker 5 times with Slow 4G throttling and 5 without; writes out/web-bench.json
+    cmds:
+      - npm run web:bench
+
+  ide-build:
+    desc: Build and test the IDE plugin in ide/ with the JDK 21 under $ARKFIX_TOOLS
+    dir: ide
+    env: &ide-env
+      JAVA_HOME:
+        sh: cd "{{.TASKFILE_DIR}}" && node --input-type=module -e 'import { javaHome } from "./tools.mjs"; console.log(javaHome())'
+    cmds:
+      - ./gradlew buildPlugin test
+
+  ide-run:
+    desc: Open corpus/type-error in IntelliJ 2026.1.1 (DevEco Studio's platform) with the ArkFix tool window
+    dir: ide
+    env: *ide-env
+    cmds:
+      - ./gradlew runIde
+
+  build:
+    desc: Build build/hello with hvigor (cold, daemon, broken) into out/hvigor
+    cmds:
+      - npm run build:hvigor

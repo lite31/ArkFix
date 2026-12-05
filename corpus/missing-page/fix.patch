@@ -1,0 +1,5 @@
+--- a/entry/src/main/resources/base/profile/main_pages.json
++++ b/entry/src/main/resources/base/profile/main_pages.json
+@@ -1 +1 @@
+-{ "src": ["pages/Indx"] }
++{ "src": ["pages/Index"] }

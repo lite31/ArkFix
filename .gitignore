@@ -1,0 +1,11 @@
+out/
+node_modules/
+# build/ is source; this keeps a broader build/ ignore rule from hiding it.
+!/build/
+# Gradle state, outputs, and the sandbox IDE for ide/.
+ide/.gradle/
+ide/.intellijPlatform/
+ide/.kotlin/
+ide/build/
+# runIde opens corpus apps as IntelliJ projects.
+corpus/*/.idea/

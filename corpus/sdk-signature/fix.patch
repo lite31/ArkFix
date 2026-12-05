@@ -1,0 +1,11 @@
+--- a/entry/src/main/ets/pages/Index.ets
++++ b/entry/src/main/ets/pages/Index.ets
+@@ -10,7 +10,7 @@
+           .fontSize(50)
+           .fontWeight(FontWeight.Bold)
+           .maxLines(1)
+-          .textOverflow(TextOverflow.Ellipsis)
++          .textOverflow({ overflow: TextOverflow.Ellipsis })
+           .onClick(() => {
+             this.message = 'Hello ArkTS';
+           })

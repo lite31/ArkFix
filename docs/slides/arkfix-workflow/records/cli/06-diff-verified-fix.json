@@ -1,0 +1,12 @@
+{
+  "name": "06-diff-verified-fix",
+  "command": "diff -u corpus/type-error/app/entry/src/main/ets/pages/Index.ets out/agent/type-error/iteration-1/entry/src/main/ets/pages/Index.ets",
+  "cwd": "/tmp/arkfix-demo (a copy of this repository)",
+  "env": {
+    "ARKFIX_TOOLS": "/tmp/arkfix-tools (a symlink to the tools directory)"
+  },
+  "terminal": "pseudo-terminal, 110 columns x 48 rows, TERM=xterm-256color",
+  "startedAt": "2026-12-05T05:49:53Z",
+  "seconds": 0.1,
+  "exitCode": 1
+}

@@ -1,0 +1,12 @@
+<idea-plugin>
+    <id>arkfix</id>
+    <name>ArkFix</name>
+    <vendor>ArkFix</vendor>
+    <description>Runs the ArkFix agent on the open ArkTS project, streams each iteration, and shows
+        every fix the checker and hvigor verified as a diff to accept or reject.</description>
+    <depends>com.intellij.modules.platform</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="ArkFix" anchor="right" icon="AllIcons.Actions.QuickfixBulb"
+                    factoryClass="arkfix.ArkFixToolWindowFactory"/>
+    </extensions>
+</idea-plugin>

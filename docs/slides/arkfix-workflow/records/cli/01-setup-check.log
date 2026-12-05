@@ -1,0 +1,8 @@
+task: [setup:check] node scripts/setup.mjs --check
+tools: /tmp/arkfix-tools
+ets: present in sdk/linux
+ohsdk: present in ohsdk/26.0.0
+clt: present in clt/x
+node-mac: present in node-mac
+jdk: present in jdk
+downloaded 0.0 MiB

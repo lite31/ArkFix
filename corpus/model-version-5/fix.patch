@@ -1,0 +1,18 @@
+--- a/hvigor/hvigor-config.json5
++++ b/hvigor/hvigor-config.json5
+@@ -1,5 +1,5 @@
+ {
+-  "modelVersion": "5.0.0",
++  "modelVersion": "6.0.0",
+   "dependencies": {},
+   "execution": {},
+   "logging": { "level": "info" },
+--- a/oh-package.json5
++++ b/oh-package.json5
+@@ -1,5 +1,5 @@
+ {
+-  "modelVersion": "5.0.0",
++  "modelVersion": "6.0.0",
+   "description": "Hello app for the hvigor spike.",
+   "dependencies": {},
+   "devDependencies": {}

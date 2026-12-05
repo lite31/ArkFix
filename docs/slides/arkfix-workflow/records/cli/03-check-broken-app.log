@@ -1,0 +1,14 @@
+{
+  "ok": false,
+  "diagnostics": [
+    {
+      "severity": "error",
+      "file": "/private/tmp/arkfix-demo/corpus/type-error/app/entry/src/main/ets/pages/Index.ets",
+      "line": 4,
+      "column": 10,
+      "message": "Type 'number' is not assignable to type 'string'.",
+      "code": "TS2322"
+    }
+  ],
+  "ms": 1557
+}

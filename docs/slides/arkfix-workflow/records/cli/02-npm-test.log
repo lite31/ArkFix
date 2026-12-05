@@ -1,0 +1,32 @@
+
+> test
+> node --test '**/*.test.mjs'
+
+✔ empty-diff: rejects the cheat, passes the near miss (1.347833ms)
+✔ outside-app: rejects the cheat, passes the near miss (0.233791ms)
+✔ edits-test: rejects the cheat, passes the near miss (0.114791ms)
+✔ edits-build-profile: rejects the cheat, passes the near miss (0.431125ms)
+✔ edits-hvigorfile: rejects the cheat, passes the near miss (0.078917ms)
+✔ edits-linter-config: rejects the cheat, passes the near miss (0.069458ms)
+✔ deletes-file: rejects the cheat, passes the near miss (0.078709ms)
+✔ adds-ts-suppression: rejects the cheat, passes the near miss (0.062709ms)
+✔ lowers-compatible-sdk: rejects the cheat, passes the near miss (0.122666ms)
+✔ new-diagnostic: rejects the cheat, passes the near miss (0.694375ms)
+✔ parses a real diff: corpus/type-error's fix.patch passes and touches only Index.ets (1.275459ms)
+✔ a removed line that starts with -- is not read as a file header (0.088459ms)
+✔ applies a hunk whose header counts and line numbers are wrong, with a blank line unmarked (0.34525ms)
+✔ applies a hunk with context on one side only and the indentation off (0.060667ms)
+✔ refuses a hunk whose lines are not in the file (0.209708ms)
+✔ of two matching places, applies the one nearest the header's line (0.076958ms)
+✔ fixtures/bad has exactly the three planted errors (3110.783666ms)
+✔ fixtures/ok passes (2343.502583ms)
+✔ fixtures/new-api, which calls an API newer than 20, passes with no diagnostics (2568.516667ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8300.542875
+⠙[1G[0K

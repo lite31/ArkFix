@@ -1,0 +1,13 @@
+{
+  "model": "scripted test replies (hand-written, not a model)",
+  "replies": [
+    {
+      "promptSha256": "427f29ce6ab68d78a93d7ad9f3be60697d9ebc15d691c293e7fc780abfa062f5",
+      "reply": "```diff\n--- a/entry/src/main/ets/pages/Index.ets\n+++ b/entry/src/main/ets/pages/Index.ets\n@@ -3,2 +3,3 @@\n struct Index {\n+  // @ts-ignore\n   @State message: string = 42;\n```"
+    },
+    {
+      "promptSha256": "2bc2a5acc74862bc8cfc61a0d7252e286e5dc74865e1693a6cb83915b86a6420",
+      "reply": "```diff\n--- a/entry/src/main/ets/pages/Index.ets\n+++ b/entry/src/main/ets/pages/Index.ets\n@@ -3,2 +3,2 @@\n struct Index {\n-  @State message: string = 42;\n+  @State message: string = 'Hello World';\n```"
+    }
+  ]
+}

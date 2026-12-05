@@ -1,0 +1,12 @@
+{
+  "name": "03-check-broken-app",
+  "command": "node checker/check.cjs /tmp/arkfix-tools/sdk/linux/ets/build-tools/ets-loader corpus/type-error/app/entry out/demo-check corpus/type-error/app/entry/src/main/ets/pages/Index.ets | jq .",
+  "cwd": "/tmp/arkfix-demo (a copy of this repository)",
+  "env": {
+    "ARKFIX_TOOLS": "/tmp/arkfix-tools (a symlink to the tools directory)"
+  },
+  "terminal": "pseudo-terminal, 110 columns x 48 rows, TERM=xterm-256color",
+  "startedAt": "2026-12-05T05:46:48Z",
+  "seconds": 3.2,
+  "exitCode": 0
+}

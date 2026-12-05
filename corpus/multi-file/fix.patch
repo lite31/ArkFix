@@ -1,0 +1,29 @@
+--- a/entry/src/main/ets/model/Item.ets
++++ b/entry/src/main/ets/model/Item.ets
+@@ -4,5 +4,5 @@
+ }
+ 
+ export function label(item: Item): string {
+-  return `${item.title}: ${item.cout}`;
++  return `${item.title}: ${item.count}`;
+ }
+--- a/entry/src/main/ets/pages/Index.ets
++++ b/entry/src/main/ets/pages/Index.ets
+@@ -5,7 +5,7 @@
+ struct Index {
+   @State items: Item[] = [
+     { title: 'Apples', count: 3 },
+-    { title: 'Pears', count: '5' },
++    { title: 'Pears', count: 5 },
+   ];
+ 
+   build() {
+@@ -14,7 +14,7 @@
+         Text(label(item))
+           .fontSize(24)
+           .maxLines(1)
+-          .textOverflow(TextOverflow.Ellipsis)
++          .textOverflow({ overflow: TextOverflow.Ellipsis })
+       }, (item: Item) => item.title)
+     }
+     .width('100%')

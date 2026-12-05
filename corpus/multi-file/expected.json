@@ -1,0 +1,9 @@
+{
+  "planted": "Three errors in two files: a misspelled field in model/Item.ets, a string in a number field, and textOverflow without its options object",
+  "tool": "checker",
+  "codes": [
+    "TS2322",
+    "TS2345",
+    "TS2551"
+  ]
+}

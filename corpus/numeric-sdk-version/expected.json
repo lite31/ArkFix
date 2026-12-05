@@ -1,0 +1,7 @@
+{
+  "planted": "compileSdkVersion 26 as a number; API 26 and later need the string \"26.0.0\"",
+  "tool": "hvigor",
+  "codes": [
+    "00306042"
+  ]
+}

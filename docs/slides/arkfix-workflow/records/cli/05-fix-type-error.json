@@ -1,0 +1,12 @@
+{
+  "name": "05-fix-type-error",
+  "command": "npm run fix -- corpus/type-error --model replay",
+  "cwd": "/tmp/arkfix-demo (a copy of this repository)",
+  "env": {
+    "ARKFIX_TOOLS": "/tmp/arkfix-tools (a symlink to the tools directory)"
+  },
+  "terminal": "pseudo-terminal, 110 columns x 48 rows, TERM=xterm-256color",
+  "startedAt": "2026-12-05T05:49:27Z",
+  "seconds": 25.5,
+  "exitCode": 0
+}

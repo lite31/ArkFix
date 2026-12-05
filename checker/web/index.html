@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ArkTS in the browser</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; margin: 0; display: grid; grid-template-columns: 1fr 1fr; height: 100vh; }
+  textarea { font: 13px/1.5 ui-monospace, Menlo, monospace; border: 0; border-right: 1px solid #ddd; padding: 12px; resize: none; outline: none; tab-size: 2; }
+  aside { padding: 12px 16px; overflow: auto; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #666; margin: 16px 0 6px; }
+  #status { font-weight: 600; }
+  ul { padding: 0; margin: 0; list-style: none; }
+  li { padding: 6px 8px; margin-bottom: 4px; border-left: 3px solid #d33; background: #fdf2f2; font-family: ui-monospace, Menlo, monospace; font-size: 12px; }
+  li.warn { border-color: #c90; background: #fdf8ec; }
+  li b { color: #555; font-weight: 600; }
+  table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  td { padding: 2px 12px 2px 0; }
+  td:first-child { color: #666; }
+  .ok { color: #187a2f; }
+</style>
+</head>
+<body>
+<textarea id="src" spellcheck="false" aria-label="Index.ets"></textarea>
+<aside>
+  <div id="status">Loading…</div>
+  <h2>Diagnostics</h2>
+  <ul id="diags"></ul>
+  <h2>Check time</h2>
+  <table>
+    <tr><td>Cold (download + first check)</td><td id="cold">–</td></tr>
+    <tr><td>of which downloading</td><td id="download">–</td></tr>
+    <tr><td>Repeat checks</td><td id="repeat">–</td></tr>
+  </table>
+  <h2>Downloaded</h2>
+  <table>
+    <tr><td>Transferred (gzip, on the wire)</td><td id="wire">–</td></tr>
+    <tr><td>Decoded</td><td id="decoded">–</td></tr>
+    <tr><td>Files</td><td id="files">–</td></tr>
+    <tr><td>Fetched on demand (not preloaded)</td><td id="misses">–</td></tr>
+  </table>
+</aside>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const mb = (n) => `${(n / 2 ** 20).toFixed(1)} MiB`;
+performance.setResourceTimingBufferSize(100_000);
+const worker = new Worker("/worker.js");
+const repeats = [];
+let busy = false, pending = null, timer;
+
+function check() {
+  if (busy) { pending = $("src").value; return; }
+  busy = true;
+  $("status").textContent = repeats.length || $("cold").textContent !== "–" ? "Checking…" : "Downloading SDK and checking…";
+  worker.postMessage({ source: $("src").value });
+}
+worker.onmessage = ({ data }) => {
+  busy = false;
+  if (data.error) { $("status").textContent = "Error"; $("diags").innerHTML = `<li>${data.error.replace(/</g, "&lt;")}</li>`; return; }
+  const { result, ms, downloadMs, bytes } = data;
+  if ($("cold").textContent === "–") { $("cold").textContent = `${ms} ms`; $("download").textContent = `${downloadMs} ms`; }
+  else { repeats.push(ms); $("repeat").textContent = repeats.map((m) => `${m} ms`).join(", "); }
+  // The worker's fetches plus the page's own (this page, the worker bundle, the fixture).
+  const page = performance.getEntriesByType("resource").reduce((n, e) => n + (e.transferSize || 0), 0)
+    + (performance.getEntriesByType("navigation")[0]?.transferSize ?? 0);
+  $("wire").textContent = mb(bytes.transferred + page);
+  $("decoded").textContent = mb(bytes.decoded);
+  $("files").textContent = bytes.files;
+  $("misses").textContent = bytes.syncMisses.length;
+  $("misses").title = bytes.syncMisses.join("\n");
+  const shown = result.diagnostics.filter((d) => d.file);
+  // For scripts/web-bench.mjs: the first result's time since navigation, then each check's own.
+  const a = (window.arkfix ??= { checks: [] });
+  a.firstResultAt ??= Math.round(performance.now());
+  a.checks.push({ ms, downloadMs, bytes: { ...bytes, syncMisses: bytes.syncMisses.length }, diagnostics: shown.map((d) => `${d.line}:${d.column} ${d.code ?? ""}`.trim()) });
+  $("status").innerHTML = result.ok ? `<span class="ok">No errors</span>` : `${shown.filter((d) => d.severity === "error").length} errors`;
+  $("diags").innerHTML = shown.map((d) =>
+    `<li class="${d.severity}"><b>${d.line}:${d.column}</b> ${d.message.replace(/</g, "&lt;")}</li>`).join("");
+  if (pending !== null) { pending = null; check(); } // the editor already holds the newest text
+};
+$("src").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(check, 400); });
+$("src").value = await (await fetch("/fixture/Index.ets")).text();
+check();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+--- a/entry/src/main/ets/pages/Index.ets
++++ b/entry/src/main/ets/pages/Index.ets
+@@ -8,7 +8,7 @@
+       Column() {
+         Text(this.message)
+           .fontSize(50)
+-          .fontWieght(FontWeight.Bold)
++          .fontWeight(FontWeight.Bold)
+           .onClick(() => {
+             this.message = 'Hello ArkTS';
+           })

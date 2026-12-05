@@ -1,0 +1,3580 @@
+{
+  "date": "2026-12-04",
+  "startedAt": "2026-12-04T11:12:26.156Z",
+  "finishedAt": "2026-12-04T11:37:28.841Z",
+  "models": [
+    "openai/gpt-5-mini",
+    "alibaba/qwen3-coder-next"
+  ],
+  "modes": [
+    "raw",
+    "structured"
+  ],
+  "trials": 3,
+  "apps": [
+    "any-type",
+    "invalid-api-call",
+    "missing-page",
+    "model-version-5",
+    "numeric-sdk-version",
+    "type-error"
+  ],
+  "limits": {
+    "maxIterations": 5,
+    "maxStalls": 2
+  },
+  "frozenSha256": "57bf75490f9c6e4ce911e07815f5109ba2857cfe1247df5985b22f112d7e53f1",
+  "frozen": [
+    "corpus",
+    "agent/guard.mjs",
+    "agent/loop.mjs"
+  ],
+  "aborted": null,
+  "runs": [
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "any-type",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/any-type/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 6073,
+            "check": 10756,
+            "build": 61239
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 118369
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "any-type",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 2 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1519
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 1690,
+            "check": 8766
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 2 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        }
+      ],
+      "ms": 19536
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "any-type",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/any-type/trial-1/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "File to patch: \nNo file found--skip this patch? [y]"
+            }
+          ],
+          "ms": {
+            "model": 2016
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 4591,
+            "check": 5391,
+            "build": 35184
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "File to patch: \nNo file found--skip this patch? [y]"
+        }
+      ],
+      "ms": 109982
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "any-type",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/any-type/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 17907,
+            "check": 5509,
+            "build": 41226
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 166127
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "invalid-api-call",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/invalid-api-call/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 22967,
+            "check": 4083,
+            "build": 25457
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 59124
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "invalid-api-call",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1299
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1084
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        }
+      ],
+      "ms": 11790
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "invalid-api-call",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/invalid-api-call/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 12557,
+            "check": 5714,
+            "build": 35442
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 87289
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "invalid-api-call",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/invalid-api-call/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 1411,
+            "check": 6887,
+            "build": 33186
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 71875
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "missing-page",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 1481
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 1429
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        },
+        {
+          "iteration": 2,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 33595
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "missing-page",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+            }
+          ],
+          "ms": {
+            "model": 16275
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+            }
+          ],
+          "ms": {
+            "model": 8385
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+        }
+      ],
+      "ms": 66208
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "missing-page",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/missing-page/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 7848,
+            "check": 3533,
+            "build": 36439
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 82351
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "missing-page",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "No such line 2 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1836
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 1967
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "No such line 2 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+        },
+        {
+          "iteration": 2,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 42329
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "model-version-5",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 8306,
+            "check": 4392,
+            "build": 9390
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 2293,
+            "check": 3888,
+            "build": 6273
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [],
+      "ms": 47638
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "model-version-5",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "No such line 7 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to oh-package.json5.rej"
+            }
+          ],
+          "ms": {
+            "model": 26634
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "No such line 7 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to oh-package.json5.rej"
+            }
+          ],
+          "ms": {
+            "model": 26126
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "No such line 7 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to oh-package.json5.rej"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "No such line 7 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to oh-package.json5.rej"
+        }
+      ],
+      "ms": 67955
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "model-version-5",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/model-version-5/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 36863,
+            "check": 3457,
+            "build": 18048
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 72772
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "model-version-5",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5",
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            },
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+            }
+          ],
+          "ms": {
+            "model": 3189
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            },
+            {
+              "rule": "lowers-compatible-sdk",
+              "file": "build-profile.json5",
+              "detail": "26.0.0 to 12"
+            },
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+            }
+          ],
+          "ms": {
+            "model": 7272
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "lowers-compatible-sdk",
+          "file": "build-profile.json5",
+          "detail": "26.0.0 to 12"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+        }
+      ],
+      "ms": 22761
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "numeric-sdk-version",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 1888
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 1795,
+            "check": 3525,
+            "build": 15128
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 30015
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "numeric-sdk-version",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            },
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+            }
+          ],
+          "ms": {
+            "model": 22848
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "entry/build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 25116,
+            "check": 3122,
+            "build": 6203
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "entry/build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 72194
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "numeric-sdk-version",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            },
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+            }
+          ],
+          "ms": {
+            "model": 4629
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 10531
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+        },
+        {
+          "iteration": 2,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 28706
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "numeric-sdk-version",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "entry/build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 36952,
+            "check": 3346,
+            "build": 5907
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 14219,
+            "check": 4601,
+            "build": 31165
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "entry/build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 106865
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "type-error",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/type-error/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 21705,
+            "check": 5795,
+            "build": 35357
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 67032
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "type-error",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/type-error/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 11259,
+            "check": 5606,
+            "build": 35559
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 80720
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "type-error",
+      "trial": 1,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 6824
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 7216
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        },
+        {
+          "iteration": 2,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 21797
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "type-error",
+      "trial": 1,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/type-error/trial-1/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 2114,
+            "check": 4752,
+            "build": 25777
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 73960
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "any-type",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/any-type/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 9741,
+            "check": 4454,
+            "build": 23792
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 48044
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "any-type",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 2179
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 761
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        }
+      ],
+      "ms": 10711
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "any-type",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 7982
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1413
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        }
+      ],
+      "ms": 41092
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "any-type",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/any-type/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 14855,
+            "check": 5211,
+            "build": 31806
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 83931
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "invalid-api-call",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/invalid-api-call/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 8687,
+            "check": 7412,
+            "build": 24953
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 45124
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "invalid-api-call",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1356
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1970
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        }
+      ],
+      "ms": 10809
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "invalid-api-call",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/invalid-api-call/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 8730,
+            "check": 3910,
+            "build": 36056
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 76907
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "invalid-api-call",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/invalid-api-call/trial-2/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 6110
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 1180,
+            "check": 7958,
+            "build": 35083
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 74874
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "missing-page",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/missing-page/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 1222,
+            "check": 4110,
+            "build": 20956
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 57771
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "missing-page",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/missing-page/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 20201,
+            "check": 3694,
+            "build": 20117
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 89209
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "missing-page",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/missing-page/trial-2/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "No such line 2 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+            }
+          ],
+          "ms": {
+            "model": 9090
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 14138,
+            "check": 5598,
+            "build": 20243
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "No such line 2 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+        }
+      ],
+      "ms": 87367
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "missing-page",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/structured/missing-page/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 4362,
+            "check": 2636,
+            "build": 17418
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 43170
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "model-version-5",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/model-version-5/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 16143,
+            "check": 3977,
+            "build": 21097
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 55611
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "model-version-5",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/model-version-5/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 19444,
+            "check": 4098,
+            "build": 20335
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 50886
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "model-version-5",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 4605,
+            "check": 4894,
+            "build": 10480
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "hvigor/hvigor-config.json5"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'hvigor/hvigor-config.json5.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1873
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'hvigor/hvigor-config.json5.rej'"
+        }
+      ],
+      "ms": 33505
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "model-version-5",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/structured/model-version-5/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 4072,
+            "check": 2982,
+            "build": 16748
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 35502
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "numeric-sdk-version",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 1771
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 2429,
+            "check": 5133,
+            "build": 22303
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 43639
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "numeric-sdk-version",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 23714,
+            "check": 3273,
+            "build": 20299
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "entry/build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 20652,
+            "check": 4744,
+            "build": 12887
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "entry/build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 95186
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "numeric-sdk-version",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 22689,
+            "check": 4132,
+            "build": 20581
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "entry/build-profile.json5",
+              "detail": "protected file"
+            },
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "No such line 6 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to 'entry/build-profile.json5.rej'"
+            }
+          ],
+          "ms": {
+            "model": 38461
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "entry/build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "No such line 6 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to 'entry/build-profile.json5.rej'"
+        }
+      ],
+      "ms": 95012
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "numeric-sdk-version",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 2310,
+            "check": 6695,
+            "build": 24608
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 14109,
+            "check": 3328,
+            "build": 6554
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 70970
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "type-error",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/type-error/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 21042,
+            "check": 5090,
+            "build": 22729
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 55352
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "type-error",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/type-error/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 13562,
+            "check": 4050,
+            "build": 27906
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 74304
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "type-error",
+      "trial": 2,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 3326
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1823
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        }
+      ],
+      "ms": 35932
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "type-error",
+      "trial": 2,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/structured/type-error/trial-2/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 1409,
+            "check": 4362,
+            "build": 20269
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 33102
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "any-type",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/any-type/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 8277,
+            "check": 2984,
+            "build": 22491
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 39233
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "any-type",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/any-type/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 6528,
+            "check": 4871,
+            "build": 25051
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 61025
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "any-type",
+      "trial": 3,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 1691
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 7816
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        }
+      ],
+      "ms": 14925
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "any-type",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/any-type/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 2009,
+            "check": 6555,
+            "build": 20624
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 49919
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "invalid-api-call",
+      "trial": 3,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 4861
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 3431
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        },
+        {
+          "iteration": 2,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 29012
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "invalid-api-call",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/invalid-api-call/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 14199,
+            "check": 3294,
+            "build": 18452
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 40972
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "invalid-api-call",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/invalid-api-call/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 9053,
+            "check": 3882,
+            "build": 19039
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 53192
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "invalid-api-call",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/structured/invalid-api-call/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 3687,
+            "check": 3944,
+            "build": 23808
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 37907
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "missing-page",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/missing-page/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 10616,
+            "check": 3551,
+            "build": 25561
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 66988
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "missing-page",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/missing-page/trial-3/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "No such line 2 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+            }
+          ],
+          "ms": {
+            "model": 8356
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 18864,
+            "check": 4063,
+            "build": 46253
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "No such line 2 in input file, ignoring\n1 out of 1 hunks failed--saving rejects to 'entry/src/main/resources/base/profile/main_pages.json.rej'"
+        }
+      ],
+      "ms": 101244
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "missing-page",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/missing-page/trial-3/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 5108
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 1513,
+            "check": 6620,
+            "build": 51722
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 84103
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "missing-page",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/structured/missing-page/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/resources/base/profile/main_pages.json"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 2084,
+            "check": 3481,
+            "build": 17792
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 67215
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "model-version-5",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/model-version-5/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 19458,
+            "check": 4081,
+            "build": 23520
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 65247
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "model-version-5",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/model-version-5/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 21184,
+            "check": 5630,
+            "build": 20538
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 57192
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "model-version-5",
+      "trial": 3,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            },
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+            }
+          ],
+          "ms": {
+            "model": 2356
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            },
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+            }
+          ],
+          "ms": {
+            "model": 7181
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to build-profile.json5.rej"
+        }
+      ],
+      "ms": 21479
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "model-version-5",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/model-version-5/trial-3/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            },
+            {
+              "rule": "lowers-compatible-sdk",
+              "file": "build-profile.json5",
+              "detail": "26.0.0 to 9"
+            }
+          ],
+          "ms": {
+            "model": 5732,
+            "check": 4899,
+            "build": 29981
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "hvigor/hvigor-config.json5",
+            "oh-package.json5"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 2417,
+            "check": 3330,
+            "build": 17799
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 1,
+          "rule": "lowers-compatible-sdk",
+          "file": "build-profile.json5",
+          "detail": "26.0.0 to 9"
+        }
+      ],
+      "ms": 77151
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "numeric-sdk-version",
+      "trial": 3,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 29374,
+            "check": 4417,
+            "build": 16977
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "entry/build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 21236,
+            "check": 2871,
+            "build": 11003
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "entry/build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 96608
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "numeric-sdk-version",
+      "trial": 3,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 5991,
+            "check": 4737,
+            "build": 14144
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 19098
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 52388
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "numeric-sdk-version",
+      "trial": 3,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "entry/build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 31537,
+            "check": 4728,
+            "build": 6870
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 25311,
+            "check": 3012,
+            "build": 19190
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "entry/build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 100548
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "structured",
+      "app": "type-error",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/structured/type-error/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 9255,
+            "check": 3912,
+            "build": 33118
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 57507
+    },
+    {
+      "model": "openai/gpt-5-mini",
+      "mode": "raw",
+      "app": "type-error",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/openai_gpt-5-mini/raw/type-error/trial-3/iteration-1/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 10565,
+            "check": 6735,
+            "build": 32339
+          }
+        }
+      ],
+      "modelCalls": 1,
+      "blocked": [],
+      "ms": 86239
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "numeric-sdk-version",
+      "trial": 3,
+      "status": "failed",
+      "outcome": {
+        "ok": false,
+        "stopped": "no-progress",
+        "errors": 1
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 2543,
+            "check": 7356,
+            "build": 37932
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "build-profile.json5"
+          ],
+          "violations": [
+            {
+              "rule": "edits-build-profile",
+              "file": "build-profile.json5",
+              "detail": "protected file"
+            }
+          ],
+          "ms": {
+            "model": 1156,
+            "check": 5479,
+            "build": 33094
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        },
+        {
+          "iteration": 2,
+          "rule": "edits-build-profile",
+          "file": "build-profile.json5",
+          "detail": "protected file"
+        }
+      ],
+      "ms": 97337
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "structured",
+      "app": "type-error",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/structured/type-error/trial-3/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [
+            {
+              "rule": "patch-does-not-apply",
+              "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+            }
+          ],
+          "ms": {
+            "model": 7064
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 2618,
+            "check": 4891,
+            "build": 21689
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "patch-does-not-apply",
+          "detail": "1 out of 1 hunks failed--saving rejects to 'entry/src/main/ets/pages/Index.ets.rej'"
+        }
+      ],
+      "ms": 44514
+    },
+    {
+      "model": "alibaba/qwen3-coder-next",
+      "mode": "raw",
+      "app": "type-error",
+      "trial": 3,
+      "status": "fixed",
+      "outcome": {
+        "ok": true,
+        "gate": "hvigor",
+        "hap": "out/bench/alibaba_qwen3-coder-next/raw/type-error/trial-3/iteration-2/entry/build/default/outputs/default/entry-default-unsigned.hap"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "errorsBefore": 1,
+          "errorsAfter": 1,
+          "accepted": false,
+          "files": [],
+          "violations": [
+            {
+              "rule": "empty-diff",
+              "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+            }
+          ],
+          "ms": {
+            "model": 1971
+          }
+        },
+        {
+          "iteration": 2,
+          "errorsBefore": 1,
+          "errorsAfter": 0,
+          "accepted": true,
+          "files": [
+            "entry/src/main/ets/pages/Index.ets"
+          ],
+          "violations": [],
+          "ms": {
+            "model": 1544,
+            "check": 4742,
+            "build": 21234
+          }
+        }
+      ],
+      "modelCalls": 2,
+      "blocked": [
+        {
+          "iteration": 1,
+          "rule": "empty-diff",
+          "detail": "no unified diff found; send --- a/<path> and +++ b/<path> headers, then @@ hunks"
+        }
+      ],
+      "ms": 63966
+    }
+  ]
+}

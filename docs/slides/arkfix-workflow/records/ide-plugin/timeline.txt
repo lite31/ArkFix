@@ -1,0 +1,25 @@
+IDE plugin run, 2026-12-05, local time CET (UTC+1). Direct captures of the runIde window.
+
+06:54:47  task ide-run starts IntelliJ IDEA Community 2026.1.1 (sandbox) with the ArkFix plugin;
+          it opens corpus/type-error (idea.log "args:" line).
+          The window is set to 1420 x 813 points; screencapture -l writes 2840 x 1626 PNGs.
+07:02     01-project-open.png, 02-tool-window-idle.png (cap.sh: saved once two captures 2.5 s
+          apart are identical).
+07:03:18  Fix project clicked (date +%s right before the accessibility click).
+          03-agent-running.png comes from a burst of one capture per second after the click,
+          the only frames showing the "Stop" button and "Running the agent with replay…".
+07:03:21  out/agent/type-error/iteration-1.patch written (file mtime; copy in this folder).
+07:03:33  out/agent/type-error/iteration-1/entry/build/default/outputs/default/
+          entry-default-unsigned.hap written (file mtime).
+07:05     04-verified-diff.png (the Project tool window hidden to widen the diff).
+07:07     Accept fix clicked; 05-fix-applied.png. Right after the click, line 4 on disk still
+          read "42": Accept changes the editor document, and the IDE saves it like any edit.
+07:08     06-editor-after-accept.png.
+07:09:06  Saved with Cmd+S; line 4 on disk read "'42'" and check.cjs returned ok:true
+          (after-accept-check.txt).
+
+idea.log lines 3659-4368 (this session): 0 lines matching "SEVERE" or "Write-unsafe".
+The "Git is not installed" balloon (xcrun, DEVELOPER_DIR) was cleared from the Notifications
+tool window before frames 01, 05 and 06; it comes from the sandbox's environment, not ArkFix.
+After the run: IDE stopped, corpus/type-error/.idea deleted, Index.ets restored from a copy
+taken before the run, diff -r against that copy clean.

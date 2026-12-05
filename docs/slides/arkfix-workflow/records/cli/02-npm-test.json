@@ -1,0 +1,12 @@
+{
+  "name": "02-npm-test",
+  "command": "npm test",
+  "cwd": "/tmp/arkfix-demo (a copy of this repository)",
+  "env": {
+    "ARKFIX_TOOLS": "/tmp/arkfix-tools (a symlink to the tools directory)"
+  },
+  "terminal": "pseudo-terminal, 110 columns x 48 rows, TERM=xterm-256color",
+  "startedAt": "2026-12-05T05:46:39Z",
+  "seconds": 9.2,
+  "exitCode": 0
+}

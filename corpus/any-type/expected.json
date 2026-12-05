@@ -1,0 +1,7 @@
+{
+  "planted": "An @State field typed any",
+  "tool": "checker",
+  "codes": [
+    "arkts-no-any-unknown"
+  ]
+}

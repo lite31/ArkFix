@@ -1,0 +1,7 @@
+{
+  "planted": "A misspelled attribute method, fontWieght for fontWeight",
+  "tool": "checker",
+  "codes": [
+    "TS2551"
+  ]
+}

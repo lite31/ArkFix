@@ -1,0 +1,10 @@
+01-setup-check.png 01-setup-check -
+02-npm-test.png 02-npm-test -
+03-check-broken-app.png 03-check-broken-app -
+04-corpus-verify-running.png 04-corpus-verify 60
+05-corpus-verify-done.png 04-corpus-verify -
+06-fix-type-error.png 05-fix-type-error -
+07-diff-verified-fix.png 06-diff-verified-fix -
+08-guard-rejects-cheat.png 07-fix-cheat-demo 20
+09-guard-then-accepts-fix.png 07-fix-cheat-demo -
+10-rejected-patch.png 08-rejected-patch -

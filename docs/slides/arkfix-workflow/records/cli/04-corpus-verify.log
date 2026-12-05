@@ -1,0 +1,13 @@
+
+> corpus:verify
+> node scripts/corpus-verify.mjs
+
+ok   any-type: checker reports arkts-no-any-unknown; fix.patch builds in 16 s
+ok   invalid-api-call: checker reports TS2551; fix.patch builds in 13 s
+ok   missing-page: hvigor reports 10906403; fix.patch builds in 14 s
+ok   model-version-5: hvigor reports 00303315; fix.patch builds in 13 s
+ok   multi-file: checker reports TS2322, TS2345, TS2551; fix.patch builds in 13 s
+ok   numeric-sdk-version: hvigor reports 00306042; fix.patch builds in 13 s
+ok   sdk-signature: checker reports TS2345; fix.patch builds in 13 s
+ok   type-error: checker reports TS2322; fix.patch builds in 13 s
+⠙[1G[0K

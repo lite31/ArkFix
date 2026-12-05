@@ -1,0 +1,20 @@
+{
+  "name": "arkfix",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test '**/*.test.mjs'",
+    "web": "node checker/web/serve.mjs",
+    "build:hvigor": "node build/build.mjs out/hvigor",
+    "corpus:verify": "node scripts/corpus-verify.mjs",
+    "fix": "node agent/fix.mjs",
+    "bench": "node bench/run.mjs",
+    "web:bench": "node scripts/web-bench.mjs"
+  },
+  "devDependencies": {
+    "buffer": "^6.0.3",
+    "esbuild": "^0.28.2",
+    "events": "^3.3.0",
+    "path-browserify": "^1.0.1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "planted": "A number assigned to a string @State field",
+  "tool": "checker",
+  "codes": [
+    "TS2322"
+  ]
+}

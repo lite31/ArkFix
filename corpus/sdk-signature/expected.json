@@ -1,0 +1,7 @@
+{
+  "planted": "textOverflow given a TextOverflow value; the SDK takes a TextOverflowOptions object",
+  "tool": "checker",
+  "codes": [
+    "TS2345"
+  ]
+}

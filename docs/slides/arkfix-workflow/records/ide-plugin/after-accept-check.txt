@@ -1,0 +1,6 @@
+$ (in the repository root, after Accept fix and ⌘S in runIde) 2026-12-05T07:09:06+0100
+$ sed -n 4p corpus/type-error/app/entry/src/main/ets/pages/Index.ets
+  @State message: string = '42';
+$ node checker/check.cjs /tmp/arkfix-tools/sdk/linux/ets/build-tools/ets-loader corpus/type-error/app/entry out/ide-after-accept-check corpus/type-error/app/entry/src/main/ets/pages/Index.ets
+{"ok":true,"diagnostics":[],"ms":1683}
+exit 0

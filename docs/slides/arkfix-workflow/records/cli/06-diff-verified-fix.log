@@ -1,0 +1,11 @@
+--- corpus/type-error/app/entry/src/main/ets/pages/Index.ets	2026-12-04 20:32:32
++++ out/agent/type-error/iteration-1/entry/src/main/ets/pages/Index.ets	2026-12-05 06:49:32
+@@ -1,7 +1,7 @@
+ @Entry
+ @Component
+ struct Index {
+-  @State message: string = 42;
++  @State message: string = '42';
+ 
+   build() {
+     Row() {
